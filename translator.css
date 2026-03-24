@@ -1,0 +1,111 @@
+.translator-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.translator-section h2 {
+  float: none;
+  margin: 40px 0 20px;
+}
+
+.translator-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.translator-panel {
+  flex: 1;
+}
+
+.translator-panel label {
+  display: block;
+  font-size: 18px;
+  font-weight: bold;
+  color: #7600bc;
+  margin-bottom: 8px;
+}
+
+.translator-panel textarea {
+  width: 100%;
+  font-size: 16px;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  resize: vertical;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', Arial, sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.translator-panel textarea:focus {
+  border-color: #7600bc;
+  outline: none;
+}
+
+.translator-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 28px;
+}
+
+.translator-controls button {
+  margin: 0;
+  padding: 10px 20px;
+  width: auto;
+  font-size: 16px;
+}
+
+.common-phrases {
+  margin-top: 40px;
+}
+
+.common-phrases h3 {
+  font-size: 24px;
+  color: #7600bc;
+  margin-bottom: 15px;
+}
+
+.phrases-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.phrase-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.phrase-card:hover {
+  border-color: #7600bc;
+  box-shadow: 0 2px 8px rgba(118, 0, 188, 0.2);
+}
+
+.phrase-card .spanish {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.phrase-card .english {
+  color: #666;
+  font-style: italic;
+}
+
+@media (max-width: 700px) {
+  .translator-container {
+    flex-direction: column;
+  }
+  .translator-controls {
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 0;
+  }
+}

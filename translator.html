@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Spanish to English Translator</title>
+    <link rel="stylesheet" href="./style.css"/>
+    <link rel="stylesheet" href="./translator.css"/>
+    <script src="./translator.js" defer></script>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <div id="home">
+        <div class="profile_name">
+          Justin Brochetti
+        </div>
+        <div class="topdiv">
+          <a class="topmenu" href="index.html">Portfolio</a>
+        </div>
+      </div>
+    </nav>
+
+    <section class="translator-section">
+      <h2>Spanish to English Translator</h2>
+      <div style="clear:both;"></div>
+
+      <div class="translator-container">
+        <div class="translator-panel">
+          <label for="spanish-input">Spanish</label>
+          <textarea id="spanish-input" rows="8" placeholder="Type Spanish text here..."></textarea>
+        </div>
+
+        <div class="translator-controls">
+          <button id="translate-btn" onclick="translate()">Translate</button>
+          <button id="clear-btn" onclick="clearAll()">Clear</button>
+          <button id="swap-btn" onclick="swapLanguages()">Swap</button>
+        </div>
+
+        <div class="translator-panel">
+          <label for="english-output">English</label>
+          <textarea id="english-output" rows="8" placeholder="Translation will appear here..." readonly></textarea>
+        </div>
+      </div>
+
+      <div class="common-phrases">
+        <h3>Common Phrases</h3>
+        <div class="phrases-grid" id="phrases-grid"></div>
+      </div>
+    </section>
+  </body>
+</html>
